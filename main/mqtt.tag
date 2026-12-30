@@ -217,10 +217,10 @@
     </member>
     <member kind="function" static="yes">
       <type>static bool</type>
-      <name>matchEndWildcardsSpecialCases</name>
+      <name>matchEndOfTopicName</name>
       <anchorfile>core__mqtt_8c.html</anchorfile>
-      <anchor>ab29bb66fe7385c52452a3087bcfbc98e</anchor>
-      <arglist>(const char *pTopicFilter, uint16_t topicFilterLength, uint16_t filterIndex)</arglist>
+      <anchor>a4c2113e79c681f891170d79e604c57de</anchor>
+      <arglist>(const char *pTopicName, uint16_t topicNameLength, const char *pTopicFilter, uint16_t topicFilterLength, uint16_t filterIndex)</arglist>
     </member>
     <member kind="function" static="yes">
       <type>static bool</type>
@@ -4785,6 +4785,13 @@
       <name>appCallback</name>
       <anchorfile>struct_m_q_t_t_context__t.html</anchorfile>
       <anchor>a73bd9259db9c3a9b84518cbf928ed91f</anchor>
+      <arglist></arglist>
+    </member>
+    <member kind="variable">
+      <type>void *</type>
+      <name>pUserData</name>
+      <anchorfile>struct_m_q_t_t_context__t.html</anchorfile>
+      <anchor>a97a340f3ce384f07d342839248f0bcf9</anchor>
       <arglist></arglist>
     </member>
     <member kind="variable">

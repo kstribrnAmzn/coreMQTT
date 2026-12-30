@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['matchendwildcardsspecialcases_0',['matchEndWildcardsSpecialCases',['../core__mqtt_8c.html#ab29bb66fe7385c52452a3087bcfbc98e',1,'core_mqtt.c']]],
+  ['matchendoftopicname_0',['matchEndOfTopicName',['../core__mqtt_8c.html#a4c2113e79c681f891170d79e604c57de',1,'core_mqtt.c']]],
   ['matchtopicfilter_1',['matchTopicFilter',['../core__mqtt_8c.html#a4c052d9dd6a81e866121c24a2ee2aa0b',1,'core_mqtt.c']]],
   ['matchwildcards_2',['matchWildcards',['../core__mqtt_8c.html#ab1f061741c445d07454cfa03786a5eea',1,'core_mqtt.c']]],
   ['max_5fvariable_5flength_5fint_5fvalue_3',['MAX_VARIABLE_LENGTH_INT_VALUE',['../core__mqtt__serializer__private_8h.html#a45496cdd6f28e9ebdfd2fd1b5e0ea813',1,'core_mqtt_serializer_private.h']]],

@@ -160,6 +160,9 @@ uint16_t&#160;</td><td class="memItemRight" valign="bottom"><b>nextPacketId</b><
 <a class="el" href="group__mqtt__callback__types.html#ga5ff18bbacb958f5973e7bc4ab035f98b">MQTTEventCallback_t</a>&#160;</td><td class="memItemRight" valign="bottom"><b>appCallback</b></td></tr>
 <tr class="memdesc:a73bd9259db9c3a9b84518cbf928ed91f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback function used to give deserialized MQTT packets to the application. <br /></td></tr>
 <tr class="separator:a73bd9259db9c3a9b84518cbf928ed91f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97a340f3ce384f07d342839248f0bcf9"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="struct_m_q_t_t_context__t.html#a97a340f3ce384f07d342839248f0bcf9">pUserData</a></td></tr>
+<tr class="memdesc:a97a340f3ce384f07d342839248f0bcf9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Application-defined data pointer.  <br /></td></tr>
+<tr class="separator:a97a340f3ce384f07d342839248f0bcf9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a01acf90953e830ba3e7f44182cb1d482"><td class="memItemLeft" align="right" valign="top"><a id="a01acf90953e830ba3e7f44182cb1d482" name="a01acf90953e830ba3e7f44182cb1d482"></a>
 uint32_t&#160;</td><td class="memItemRight" valign="bottom"><b>lastPacketTxTime</b></td></tr>
 <tr class="memdesc:a01acf90953e830ba3e7f44182cb1d482"><td class="mdescLeft">&#160;</td><td class="mdescRight">Timestamp of the last packet sent by the library. <br /></td></tr>
@@ -239,6 +242,23 @@ bool&#160;</td><td class="memItemRight" valign="bottom"><b>waitingForPingResp</b
 
 <p>The application-configured maximum number of incoming publish records, as passed to <a class="el" href="core__mqtt_8h.html#a5cccbe5ebf767a6da5fc83db6ca8cbdf" title="Initialize an MQTT context for QoS &gt; 0.">MQTT_InitStatefulQoS</a>. </p>
 <dl class="section note"><dt>Note</dt><dd><a class="el" href="struct_m_q_t_t_context__t.html#aa33ed2e10380a854629f1386d0323ea8" title="The maximum number of incoming publish records.">incomingPublishRecordMaxCount</a> is the effective limit actually used by the state engine; it is recomputed as the minimum of this configured value and the client's Receive Maximum on every successful <a class="el" href="core__mqtt_8h.html#a454a3ec3559a26e007a76f0efeb25c4b" title="Establish an MQTT session.">MQTT_Connect</a>. </dd></dl>
+
+</div>
+</div>
+<a id="a97a340f3ce384f07d342839248f0bcf9" name="a97a340f3ce384f07d342839248f0bcf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97a340f3ce384f07d342839248f0bcf9">&#9670;&#160;</a></span>pUserData</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void* MQTTContext_t::pUserData</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Application-defined data pointer. </p>
+<p>The library never reads or modifies this field; it allows the application to access its own state from an <a class="el" href="group__mqtt__callback__types.html#ga5ff18bbacb958f5973e7bc4ab035f98b" title="Application callback for receiving incoming publishes and incoming acks, as well as adding properties...">MQTTEventCallback_t</a> callback through the pContext parameter. As <a class="el" href="core__mqtt_8h.html#ae8444f3a85535e62cdb1ae9c192677d6" title="Initialize an MQTT context.">MQTT_Init</a> clears the entire context, set this field only after calling <a class="el" href="core__mqtt_8h.html#ae8444f3a85535e62cdb1ae9c192677d6" title="Initialize an MQTT context.">MQTT_Init</a>. </p>
 
 </div>
 </div>
